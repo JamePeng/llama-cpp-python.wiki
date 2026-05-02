@@ -54,7 +54,7 @@ If you are new to this wiki, read the pages in this order:
 
 If you are contributing documentation, start with:
 
-1. [[SCHEMA|Wiki Schema]((https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/SCHEMA.md))]
+1. [[SCHEMA|Wiki Schema](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/SCHEMA.md)]
 2. [[contributing-to-wiki|Contributing to the Wiki](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/contributing-to-wiki.md)]
 
 ---
