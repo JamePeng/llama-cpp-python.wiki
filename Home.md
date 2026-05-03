@@ -1,5 +1,7 @@
 # llama-cpp-python Wiki
 
+<img width="800" height="400" alt="logo" src="https://github.com/user-attachments/assets/8a6822b4-a2ab-433a-842d-1d67bd7b99a8" />
+
 Welcome to the `llama-cpp-python` wiki :)
 
 This wiki provides structured, source-code-aligned documentation for the public APIs, core classes, modules, examples, and development notes of `llama-cpp-python`.
@@ -112,3 +114,4 @@ This wiki follows a few core rules:
 - GitHub: [llama-cpp-python](https://github.com/JamePeng/llama-cpp-python)
 - Wiki schema: [SCHEMA](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/SCHEMA.md)
 - Contribution guide: [contributing-to-wiki](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/contributing-to-wiki.md)
+***
