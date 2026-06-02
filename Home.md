@@ -54,7 +54,7 @@ This section contains maintainer-facing development notes, workflows, and LLM-as
 
 | Page | Description |
 |---|---|
-| [[development/Git Commit Generation Agent]] | Helper workflow for generating clear, structured, and source-aware Git commit messages. |
+| [development/Git Commit Generation Agent] | Helper workflow for generating clear, structured, and source-aware Git commit messages. |
 
 ---
 
