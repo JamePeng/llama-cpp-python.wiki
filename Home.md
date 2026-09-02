@@ -2,7 +2,6 @@
 
 <img width="800" height="400" alt="logo" src="https://github.com/user-attachments/assets/8a6822b4-a2ab-433a-842d-1d67bd7b99a8" />
 
-
 Welcome to the `llama-cpp-python` wiki :)
 
 This wiki provides source-aligned documentation for the public APIs, core
@@ -35,6 +34,8 @@ vendored `llama.cpp` APIs remain the source of truth.
 | [Llama Grammar](modules/LlamaGrammar.md) | Grammar parsing and constrained-generation utilities. |
 | [Llama Speculative Decoding](modules/LlamaSpeculative.md) | Stateful MTP, DFlash, DFlash2, DSpark, and n-gram engines; configuration, lifecycle, rollback, statistics, and benchmarks. |
 | [Logger](modules/Logger.md) | Python and native logging configuration, callbacks, levels, filtering, and output routing. |
+| [llama.cpp ctypes Bindings](modules/LlamaCppBindings.md) | Source-oriented reference for the low-level llama.cpp and ggml ctypes bindings. |
+| [MTMD ctypes Bindings](modules/MTMDCppBindings.md) | Source-oriented reference for the low-level multimodal ctypes bindings. |
 
 ### Feature Guides
 
@@ -103,6 +104,8 @@ Completed pages currently linked from this index:
 - `modules/LlamaGrammar.md`
 - `modules/LlamaSpeculative.md`
 - `modules/Logger.md`
+- `modules/LlamaCppBindings.md`
+- `modules/MTMDCppBindings.md`
 - `features/embeddings-rerank.md`
 - `examples/dflash2-speculative-decoding.md`
 - `development/git-commit-generation-agent.md`
@@ -118,7 +121,6 @@ and checked against the implementation.
 - Basic and chat-completion examples
 - Vision and audio examples
 - Caching, grammar, multi-model, and tool-call feature guides
-- Low-level llama.cpp and MTMD ctypes bindings
 - Common and MCP type references
 - Troubleshooting and backend diagnostics
 
