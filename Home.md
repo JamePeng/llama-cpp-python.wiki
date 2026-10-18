@@ -17,57 +17,57 @@ vendored `llama.cpp` APIs remain the source of truth.
 
 | Page | Description |
 |---|---|
-| [Installation](install.md) | Build and source-installation guide covering Python setup, CMake options, native backends, hardware acceleration, rebuilds, and verification. |
-| [Runtime Troubleshooting](troubleshooting.md) | Cache misses, stale snapshots, cancellation, media failures, and embedding state changes. |
+| [Installation](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/install.md) | Build and source-installation guide covering Python setup, CMake options, native backends, hardware acceleration, rebuilds, and verification. |
+| [Runtime Troubleshooting](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/troubleshooting.md) | Cache misses, stale snapshots, cancellation, media failures, and embedding state changes. |
 
 ### Core API
 
 | Page | Description |
 |---|---|
-| [Llama](core/Llama.md) | Main high-level interface for GGUF loading, text and chat completion, tokenization, embeddings, sampling, speculative decoding, caching, and lifecycle management. |
+| [Llama](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/core/Llama.md) | Main high-level interface for GGUF loading, text and chat completion, tokenization, embeddings, sampling, speculative decoding, caching, and lifecycle management. |
 
 ### Modules
 
 | Page | Description |
 |---|---|
-| [Llama Cache](modules/LlamaCache.md) | Cache interfaces and implementations for reusing model state across repeated prompts. |
-| [Llama Embedding](modules/LlamaEmbedding.md) | Text and multimodal embedding APIs, projector configuration, output formats, and batching behavior. |
-| [Llama Batch](modules/LlamaBatch.md) | Internal batch builders, per-entry inputs, range submission, output indices, and resource ownership. |
-| [Llama Grammar](modules/LlamaGrammar.md) | Grammar definitions, custom roots, lazy triggers, JSON Schema conversion, errors, and sampler ownership. |
-| [Llama Speculative Decoding](modules/LlamaSpeculative.md) | Stateful MTP, DFlash, DFlash2, DSpark, and n-gram engines; configuration, lifecycle, rollback, statistics, and benchmarks. |
-| [Logger](modules/Logger.md) | Python and native logging configuration, callbacks, levels, filtering, and output routing. |
-| [llama.cpp ctypes Bindings](modules/LlamaCppBindings.md) | Source-oriented reference for the low-level llama.cpp and ggml ctypes bindings. |
-| [MTMD ctypes Bindings](modules/MTMDCppBindings.md) | Source-oriented reference for the low-level multimodal ctypes bindings. |
+| [Llama Cache](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaCache.md) | Cache interfaces and implementations for reusing model state across repeated prompts. |
+| [Llama Embedding](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaEmbedding.md) | Text and multimodal embedding APIs, projector configuration, output formats, and batching behavior. |
+| [Llama Batch](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaBatch.md) | Internal batch builders, per-entry inputs, range submission, output indices, and resource ownership. |
+| [Llama Grammar](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaGrammar.md) | Grammar definitions, custom roots, lazy triggers, JSON Schema conversion, errors, and sampler ownership. |
+| [Llama Speculative Decoding](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaSpeculative.md) | Stateful MTP, DFlash, DFlash2, DSpark, and n-gram engines; configuration, lifecycle, rollback, statistics, and benchmarks. |
+| [Logger](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/Logger.md) | Python and native logging configuration, callbacks, levels, filtering, and output routing. |
+| [llama.cpp ctypes Bindings](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaCppBindings.md) | Source-oriented reference for the low-level llama.cpp and ggml ctypes bindings. |
+| [MTMD ctypes Bindings](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/MTMDCppBindings.md) | Source-oriented reference for the low-level multimodal ctypes bindings. |
 
 ### Feature Guides
 
 | Page | Description |
 |---|---|
-| [Caching and State Reuse](features/caching.md) | Live prefixes, full snapshots, partial checkpoints, ownership, and cache misses. |
-| [Embeddings and Reranking](features/embeddings-rerank.md) | Sentence and text/image/audio embeddings, token-level vectors, normalization, streaming batches, similarity output, and cross-encoder reranking. |
-| [Grammar and Constrained Generation](features/grammar.md) | GBNF and JSON Schema usage, reusable definitions, lazy sampling, conversion optimizations, and supported behavior and limitations. |
-| [RPC Model Offloading](features/rpc.md) | Build and start an RPC backend, select remote and local devices, handle registration failures, and use multimodal models. |
+| [Caching and State Reuse](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/features/caching.md) | Live prefixes, full snapshots, partial checkpoints, ownership, and cache misses. |
+| [Embeddings and Reranking](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/features/embeddings-rerank.md) | Sentence and text/image/audio embeddings, token-level vectors, normalization, streaming batches, similarity output, and cross-encoder reranking. |
+| [Grammar and Constrained Generation](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/features/grammar.md) | GBNF and JSON Schema usage, reusable definitions, lazy sampling, conversion optimizations, and supported behavior and limitations. |
+| [RPC Model Offloading](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/features/rpc.md) | Build and start an RPC backend, select remote and local devices, handle registration failures, and use multimodal models. |
 
 ### Examples
 
 | Page | Description |
 |---|---|
-| [Qwen3.5 Image Chat](examples/vision/vision-qwen.md) | Matching model/projector setup, image requests, n-gram speculation, and prefill recovery. |
-| [DFlash2 Speculative Decoding](examples/dflash2-speculative-decoding.md) | Configure a DFlash2 sidecar, validate selector execution, compare ordinary and speculative output, and tune draft length. |
-| [MTMD Speech Synthesis](examples/audio/audio-tts.md) | Generate speech with Qwen3-TTS Base or Pocket TTS; configure reference audio and FA, and explore CLI and Streamlit examples. |
+| [Qwen3.5 Image Chat](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/examples/vision/vision-qwen.md) | Matching model/projector setup, image requests, n-gram speculation, and prefill recovery. |
+| [DFlash2 Speculative Decoding](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/examples/dflash2-speculative-decoding.md) | Configure a DFlash2 sidecar, validate selector execution, compare ordinary and speculative output, and tune draft length. |
+| [MTMD Speech Synthesis](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/examples/audio/audio-tts.md) | Generate speech with Qwen3-TTS Base or Pocket TTS; configure reference audio and FA, and explore CLI and Streamlit examples. |
 
 ### Development
 
 | Page | Description |
 |---|---|
-| [Git Commit Generation Agent](development/git-commit-generation-agent.md) | Maintainer workflow for producing clear, structured, and source-aware Git commit messages. |
+| [Git Commit Generation Agent](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/development/git-commit-generation-agent.md) | Maintainer workflow for producing clear, structured, and source-aware Git commit messages. |
 
 ### Wiki Maintenance
 
 | Page | Description |
 |---|---|
-| [Wiki Schema](SCHEMA.md) | Documentation structure, page templates, source requirements, and maintenance rules. |
-| [Contributing to the Wiki](contributing-to-wiki.md) | Contribution workflow for creating and updating documentation. |
+| [Wiki Schema](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/SCHEMA.md) | Documentation structure, page templates, source requirements, and maintenance rules. |
+| [Contributing to the Wiki](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/contributing-to-wiki.md) | Contribution workflow for creating and updating documentation. |
 
 ---
 
@@ -75,46 +75,46 @@ vendored `llama.cpp` APIs remain the source of truth.
 
 For general model loading and generation:
 
-1. [Installation](install.md)
-2. [Llama](core/Llama.md)
-3. [Llama Cache](modules/LlamaCache.md)
-4. [Llama Grammar](modules/LlamaGrammar.md)
-5. [Logger](modules/Logger.md)
+1. [Installation](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/install.md)
+2. [Llama](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/core/Llama.md)
+3. [Llama Cache](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaCache.md)
+4. [Llama Grammar](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaGrammar.md)
+5. [Logger](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/Logger.md)
 
 For embeddings and reranking:
 
-1. [Llama Embedding](modules/LlamaEmbedding.md)
-2. [Embeddings and Reranking](features/embeddings-rerank.md)
+1. [Llama Embedding](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaEmbedding.md)
+2. [Embeddings and Reranking](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/features/embeddings-rerank.md)
 
 For grammar-constrained generation:
 
-1. [Grammar and Constrained Generation](features/grammar.md)
-2. [Llama Grammar](modules/LlamaGrammar.md)
-3. [Llama](core/Llama.md)
+1. [Grammar and Constrained Generation](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/features/grammar.md)
+2. [Llama Grammar](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaGrammar.md)
+3. [Llama](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/core/Llama.md)
 
 For speculative decoding:
 
-1. [Llama](core/Llama.md)
-2. [Llama Speculative Decoding](modules/LlamaSpeculative.md)
-3. [DFlash2 Speculative Decoding](examples/dflash2-speculative-decoding.md)
+1. [Llama](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/core/Llama.md)
+2. [Llama Speculative Decoding](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaSpeculative.md)
+3. [DFlash2 Speculative Decoding](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/examples/dflash2-speculative-decoding.md)
 
 For RPC model offloading:
 
-1. [Installation](install.md#rpc-build-option)
-2. [RPC Model Offloading](features/rpc.md)
-3. [Llama](core/Llama.md)
+1. [Installation](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/install.md#rpc-build-option)
+2. [RPC Model Offloading](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/features/rpc.md)
+3. [Llama](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/core/Llama.md)
 
 For text-to-speech:
 
-1. [MTMD Speech Synthesis](examples/audio/audio-tts.md) — Qwen3-TTS Base and Pocket TTS, reference audio, Flash Attention, output formats, and current cloning limitations.
-2. [CLI TTS Example](../../examples/high_level_api/mtmd_tts.py) — single requests, multilingual scenarios, and batch synthesis.
-3. [Streamlit TTS Playground](../../examples/streamlit_tts/README.md) — reference upload/recording, playback, and downloads.
+1. [MTMD Speech Synthesis](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/examples/audio/audio-tts.md) — Qwen3-TTS Base and Pocket TTS, reference audio, Flash Attention, output formats, and current cloning limitations.
+2. [CLI TTS Example](https://github.com/JamePeng/llama-cpp-python/blob/main/examples/high_level_api/mtmd_tts.py) — single requests, multilingual scenarios, and batch synthesis.
+3. [Streamlit TTS Playground](https://github.com/JamePeng/llama-cpp-python/blob/main/examples/streamlit_tts/README.md) — reference upload/recording, playback, and downloads.
 
 For documentation contributors:
 
-1. [Wiki Schema](SCHEMA.md)
-2. [Contributing to the Wiki](contributing-to-wiki.md)
-3. [Git Commit Generation Agent](development/git-commit-generation-agent.md)
+1. [Wiki Schema](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/SCHEMA.md)
+2. [Contributing to the Wiki](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/contributing-to-wiki.md)
+3. [Git Commit Generation Agent](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/development/git-commit-generation-agent.md)
 
 ---
 
@@ -174,6 +174,6 @@ and checked against the implementation.
 ## Project Links
 
 - [llama-cpp-python on GitHub](https://github.com/JamePeng/llama-cpp-python)
-- [Installation guide](install.md)
-- [Wiki schema](SCHEMA.md)
-- [Contribution guide](contributing-to-wiki.md)
+- [Installation guide](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/install.md)
+- [Wiki schema](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/SCHEMA.md)
+- [Contribution guide](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/contributing-to-wiki.md)
