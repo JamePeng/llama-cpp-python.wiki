@@ -53,6 +53,7 @@ vendored `llama.cpp` APIs remain the source of truth.
 | Page | Description |
 |---|---|
 | [Qwen3.5 Image Chat](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/examples/vision/vision-qwen.md) | Matching model/projector setup, image requests, n-gram speculation, and prefill recovery. |
+| [Stateful Speculative Decoding](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/examples/speculative-decoding.md) | Choose a draft source, run a DSpark sidecar, compare host/device feature transfer, and understand state reuse. |
 | [DFlash2 Speculative Decoding](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/examples/dflash2-speculative-decoding.md) | Configure a DFlash2 sidecar, validate selector execution, compare ordinary and speculative output, and tune draft length. |
 | [MTMD Speech Synthesis](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/examples/audio/audio-tts.md) | Generate speech with Qwen3-TTS Base or Pocket TTS; configure reference audio and FA, and explore CLI and Streamlit examples. |
 
@@ -94,9 +95,10 @@ For grammar-constrained generation:
 
 For speculative decoding:
 
-1. [Llama](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/core/Llama.md)
-2. [Llama Speculative Decoding](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaSpeculative.md)
-3. [DFlash2 Speculative Decoding](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/examples/dflash2-speculative-decoding.md)
+1. [Stateful Speculative Decoding](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/examples/speculative-decoding.md)
+2. [Llama](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/core/Llama.md)
+3. [Llama Speculative Decoding](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaSpeculative.md)
+4. [DFlash2 Speculative Decoding](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/examples/dflash2-speculative-decoding.md)
 
 For RPC model offloading:
 
@@ -138,6 +140,7 @@ Completed pages currently linked from this index:
 - `features/caching.md`
 - `examples/vision/vision-qwen.md`
 - `troubleshooting.md`
+- `examples/speculative-decoding.md`
 - `examples/dflash2-speculative-decoding.md`
 - `examples/audio/audio-tts.md`
 - `development/git-commit-generation-agent.md`
