@@ -33,7 +33,7 @@ vendored `llama.cpp` APIs remain the source of truth.
 | [Llama Cache](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaCache.md) | Cache interfaces and implementations for reusing model state across repeated prompts. |
 | [Llama Embedding](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaEmbedding.md) | Text and multimodal embedding APIs, projector configuration, output formats, and batching behavior. |
 | [Llama Batch](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaBatch.md) | Internal batch builders, per-entry inputs, range submission, output indices, and resource ownership. |
-| [Llama Grammar](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaGrammar.md) | Grammar definitions, custom roots, lazy triggers, JSON Schema conversion, errors, and sampler ownership. |
+| [Llama Grammar](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaGrammar.md) | Grammar definitions, built-in rules, custom roots, lazy triggers, Schema intersections, depth limits, and sampler ownership. |
 | [Llama Speculative Decoding](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaSpeculative.md) | Stateful MTP, DFlash, DFlash2, DSpark, and n-gram engines; configuration, lifecycle, rollback, statistics, and benchmarks. |
 | [Logger](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/Logger.md) | Python and native logging configuration, callbacks, levels, filtering, and output routing. |
 | [llama.cpp ctypes Bindings](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaCppBindings.md) | Source-oriented reference for the low-level llama.cpp and ggml ctypes bindings. |
@@ -45,7 +45,7 @@ vendored `llama.cpp` APIs remain the source of truth.
 |---|---|
 | [Caching and State Reuse](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/features/caching.md) | Live prefixes, full snapshots, partial checkpoints, ownership, and cache misses. |
 | [Embeddings and Reranking](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/features/embeddings-rerank.md) | Sentence and text/image/audio embeddings, token-level vectors, normalization, streaming batches, similarity output, and cross-encoder reranking. |
-| [Grammar and Constrained Generation](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/features/grammar.md) | GBNF and JSON Schema usage, reusable definitions, lazy sampling, conversion optimizations, and supported behavior and limitations. |
+| [Grammar and Constrained Generation](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/features/grammar.md) | GBNF and JSON Schema usage, numeric intersections, depth limits, reusable definitions, lazy sampling, and conversion limitations. |
 | [RPC Model Offloading](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/features/rpc.md) | Build and start an RPC backend, select remote and local devices, handle registration failures, and use multimodal models. |
 
 ### Examples
