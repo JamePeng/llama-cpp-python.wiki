@@ -24,7 +24,7 @@ vendored `llama.cpp` APIs remain the source of truth.
 
 | Page | Description |
 |---|---|
-| [Llama](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/core/Llama.md) | Main high-level interface for GGUF loading, text and chat completion, tokenization, embeddings, sampling, speculative decoding, caching, and lifecycle management. |
+| [Llama](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/core/Llama.md) | GGUF loading and [model inspection](core/Llama.md#model-inspection), generation, [SystemOne decisions](core/Llama.md#create_decision), embeddings, sampling, caching and lifecycle management. |
 
 ### Modules
 
@@ -37,8 +37,8 @@ vendored `llama.cpp` APIs remain the source of truth.
 | [Llama Speculative Decoding](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaSpeculative.md) | Stateful MTP, DFlash, DFlash2, DSpark, and n-gram engines; configuration, lifecycle, rollback, statistics, and benchmarks. |
 | [Logger](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/Logger.md) | Python and native logging configuration, callbacks, levels, filtering, and output routing. |
 | [llama.cpp ctypes Bindings](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaCppBindings.md) | Source-oriented reference for the low-level llama.cpp and ggml ctypes bindings. |
-| [Llama Multimodal](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaMultimodal.md) | Base encoding, generic handlers, image/audio/video examples, multi-turn streaming and Gemma4 MTP, placeholder adaptation, and custom decoders. |
-| [MTMD ctypes Bindings](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/MTMDCppBindings.md) | Minimal native setup, processing flow, ownership, and ABI requirements. |
+| [Llama Multimodal](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaMultimodal.md) | Media preprocessing, generic handlers, image/audio/video chat, Gemma4 MTP, [multimodal decisions](modules/LlamaMultimodal.md#multimodal-decisions), placeholders and custom decoders. |
+| [MTMD ctypes Bindings](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/MTMDCppBindings.md) | Native setup, decoding options, media metadata, resource ownership and ABI requirements. |
 
 ### Feature Guides
 
