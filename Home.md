@@ -4,14 +4,14 @@
 
 Welcome to the `llama-cpp-python` wiki :)
 
-First [install the library](install.md) and [verify the installation](install.md#verify-installation).
-Then use [`Llama`](core/Llama.md) to load a GGUF model and
-[send your first message](core/Llama.md#create_chat_completion).
+First [install the library](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/install.md) and [verify the installation](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/install.md#verify-installation).
+Then use [`Llama`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/core/Llama.md) to load a GGUF model and
+[send your first message](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/core/Llama.md#create_chat_completion).
 
 [Quick Navigation](#quick-navigation) · [Start with a task](#start-with-a-task) ·
 [Recommended reading order](#recommended-reading-order) · [Completed pages](#completed-pages)
 
-**What's changed?** Check the [changelog](../../CHANGELOG.md) for new
+**What's changed?** Check the [changelog](https://github.com/JamePeng/llama-cpp-python/blob/main/CHANGELOG.md) for new
 features and upgrade notes. This Wiki follows the source in this checkout.
 Run `python -m pip show llama-cpp-python` in your project environment to
 check your installed version. Features under **Unreleased** may be missing
@@ -23,65 +23,65 @@ from your installation.
 
 | Page | Description |
 |---|---|
-| [Installation](install.md) | Build and source-installation guide covering Python setup, CMake options, native backends, hardware acceleration, rebuilds, and verification. |
+| [Installation](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/install.md) | Build and source-installation guide covering Python setup, CMake options, native backends, hardware acceleration, rebuilds, and verification. |
 
 ### Core API
 
 | Page | Description |
 |---|---|
-| [Llama](core/Llama.md) | Load and [inspect a model](core/Llama.md#model-inspection), [start a chat](core/Llama.md#create_chat_completion), generate text, configure sampling and caching, or use embeddings and [decisions](core/Llama.md#create_decision). |
+| [Llama](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/core/Llama.md) | Load and [inspect a model](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/core/Llama.md#model-inspection), [start a chat](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/core/Llama.md#create_chat_completion), generate text, configure sampling and caching, or use embeddings and [decisions](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/core/Llama.md#create_decision). |
 
 ### Modules
 
 | Page | Description |
 |---|---|
-| [Llama Multimodal](modules/LlamaMultimodal.md) | Review [shared handler settings](modules/LlamaMultimodal.md#mtmdbasehandler), then [set up a chat handler](modules/LlamaMultimodal.md#genericmtmdchathandler) for images, audio and video. |
-| [Llama Cache](modules/LlamaCache.md) | Cache interfaces and implementations for reusing model state across repeated prompts. |
-| [Llama Embedding](modules/LlamaEmbedding.md) | Text and multimodal embedding APIs, projector configuration, output formats, and batching behavior. |
-| [Llama Batch](modules/LlamaBatch.md) | Internal batch builders, per-entry inputs, range submission, output indices, and resource ownership. |
-| [Llama Grammar](modules/LlamaGrammar.md) | Grammar definitions, built-in rules, custom roots, lazy triggers, Schema intersections, depth limits, and sampler ownership. |
-| [Llama Speculative Decoding](modules/LlamaSpeculative.md) | Stateful MTP, DFlash, DFlash2, DSpark, and n-gram engines; configuration, lifecycle, rollback, statistics, and benchmarks. |
-| [Logger](modules/Logger.md) | Python and native logging configuration, callbacks, levels, filtering, and output routing. |
-| [llama.cpp ctypes Bindings](modules/LlamaCppBindings.md) | Source-oriented reference for the low-level llama.cpp and ggml ctypes bindings. |
-| [MTMD ctypes Bindings](modules/MTMDCppBindings.md) | Native setup, decoding options, media metadata, resource ownership and ABI requirements. |
+| [Llama Multimodal](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaMultimodal.md) | Review [shared handler settings](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaMultimodal.md#mtmdbasehandler), then [set up a chat handler](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaMultimodal.md#genericmtmdchathandler) for images, audio and video. |
+| [Llama Cache](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaCache.md) | Cache interfaces and implementations for reusing model state across repeated prompts. |
+| [Llama Embedding](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaEmbedding.md) | Text and multimodal embedding APIs, projector configuration, output formats, and batching behavior. |
+| [Llama Batch](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaBatch.md) | Internal batch builders, per-entry inputs, range submission, output indices, and resource ownership. |
+| [Llama Grammar](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaGrammar.md) | Grammar definitions, built-in rules, custom roots, lazy triggers, Schema intersections, depth limits, and sampler ownership. |
+| [Llama Speculative Decoding](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaSpeculative.md) | Stateful MTP, DFlash, DFlash2, DSpark, and n-gram engines; configuration, lifecycle, rollback, statistics, and benchmarks. |
+| [Logger](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/Logger.md) | Python and native logging configuration, callbacks, levels, filtering, and output routing. |
+| [llama.cpp ctypes Bindings](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaCppBindings.md) | Source-oriented reference for the low-level llama.cpp and ggml ctypes bindings. |
+| [MTMD ctypes Bindings](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/MTMDCppBindings.md) | Native setup, decoding options, media metadata, resource ownership and ABI requirements. |
 
 ### Feature Guides
 
 | Page | Description |
 |---|---|
-| [Caching and State Reuse](features/caching.md) | Live prefixes, full snapshots, partial checkpoints, ownership, and cache misses. |
-| [Embeddings and Reranking](features/embeddings-rerank.md) | Sentence and text/image/audio embeddings, token-level vectors, normalization, streaming batches, similarity output, and cross-encoder reranking. |
-| [Grammar and Constrained Generation](features/grammar.md) | GBNF and JSON Schema usage, numeric intersections, depth limits, reusable definitions, lazy sampling, and conversion limitations. |
-| [RPC Model Offloading](features/rpc.md) | Build and start an RPC backend, select remote and local devices, handle registration failures, and use multimodal models. |
+| [Caching and State Reuse](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/features/caching.md) | Live prefixes, full snapshots, partial checkpoints, ownership, and cache misses. |
+| [Embeddings and Reranking](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/features/embeddings-rerank.md) | Sentence and text/image/audio embeddings, token-level vectors, normalization, streaming batches, similarity output, and cross-encoder reranking. |
+| [Grammar and Constrained Generation](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/features/grammar.md) | GBNF and JSON Schema usage, numeric intersections, depth limits, reusable definitions, lazy sampling, and conversion limitations. |
+| [RPC Model Offloading](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/features/rpc.md) | Build and start an RPC backend, select remote and local devices, handle registration failures, and use multimodal models. |
 
 ### Examples
 
 | Page | Description |
 |---|---|
-| [Qwen3.5 Image Chat](examples/vision/vision-qwen.md) | Matching model/projector setup, image requests, n-gram speculation, and prefill recovery. |
-| [Inkling 2 Mini Image Chat](examples/vision/vision-inkling2.md) | Run image chat with speculation off, DFlash2, or DSpark. Compare end-to-end latency and output throughput on the same requests. |
-| [Stateful Speculative Decoding](examples/speculative-decoding.md) | Choose a draft source, run a DSpark sidecar, compare host/device feature transfer, and understand state reuse. |
-| [DFlash2 Speculative Decoding](examples/dflash2-speculative-decoding.md) | Configure a DFlash2 sidecar, validate selector execution, compare ordinary and speculative output, and tune draft length. |
-| [MTMD Speech Synthesis](examples/audio/audio-tts.md) | Generate speech or YuE2 stereo songs; learn model options and explore CLI and Streamlit examples. |
+| [Qwen3.5 Image Chat](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/examples/vision/vision-qwen.md) | Matching model/projector setup, image requests, n-gram speculation, and prefill recovery. |
+| [Inkling 2 Mini Image Chat](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/examples/vision/vision-inkling2.md) | Run image chat with speculation off, DFlash2, or DSpark. Compare end-to-end latency and output throughput on the same requests. |
+| [Stateful Speculative Decoding](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/examples/speculative-decoding.md) | Choose a draft source, run a DSpark sidecar, compare host/device feature transfer, and understand state reuse. |
+| [DFlash2 Speculative Decoding](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/examples/dflash2-speculative-decoding.md) | Configure a DFlash2 sidecar, validate selector execution, compare ordinary and speculative output, and tune draft length. |
+| [MTMD Speech Synthesis](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/examples/audio/audio-tts.md) | Generate speech or YuE2 stereo songs; learn model options and explore CLI and Streamlit examples. |
 
 ### Troubleshooting
 
 | Page | Description |
 |---|---|
-| [Runtime Troubleshooting](troubleshooting.md) | Cache misses, stale snapshots, cancellation, media failures, and embedding state changes. |
+| [Runtime Troubleshooting](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/troubleshooting.md) | Cache misses, stale snapshots, cancellation, media failures, and embedding state changes. |
 
 ### Development
 
 | Page | Description |
 |---|---|
-| [Git Commit Generation Agent](development/git-commit-generation-agent.md) | Maintainer workflow for producing clear, structured, and source-aware Git commit messages. |
+| [Git Commit Generation Agent](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/development/git-commit-generation-agent.md) | Maintainer workflow for producing clear, structured, and source-aware Git commit messages. |
 
 ### Wiki Maintenance
 
 | Page | Description |
 |---|---|
-| [Wiki Schema](SCHEMA.md) | Page coverage, metadata, evidence and writing conventions. |
-| [Contributing to the Wiki](contributing-to-wiki.md) | Choose where to document a change, maintain links and review examples. |
+| [Wiki Schema](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/SCHEMA.md) | Page coverage, metadata, evidence and writing conventions. |
+| [Contributing to the Wiki](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/contributing-to-wiki.md) | Choose where to document a change, maintain links and review examples. |
 
 ---
 
@@ -89,21 +89,21 @@ from your installation.
 
 | I want to… | Start here | What I get |
 | --- | --- | --- |
-| Set up the library | [Install](install.md) and [verify the package](install.md#verify-installation) | An import check and the installed version |
-| Chat with a local model | [Send a message](core/Llama.md#create_chat_completion) | The assistant's reply as text |
-| Describe a picture | [Load a vision model and an image](modules/LlamaMultimodal.md#image-chat) | A text description |
-| Ask another question about the same image | [Keep the image and previous replies in the conversation](modules/LlamaMultimodal.md#follow-up-questions-about-the-same-media) | An answer that uses the earlier context |
-| Summarize a video | [Read sampled frames](../../README.md#loading-a-local-video-with-generic-mtmd) or [include the soundtrack with Gemma4](../../README.md#send-a-video-with-its-soundtrack) | A summary of the action and, with audio, the dialogue |
-| Transcribe a recording | [Run speech recognition](../../README.md#speech-recognition-with-qwen3-asr-speech-to-text) | A text transcript |
-| Read text aloud | [Generate speech](examples/audio/audio-tts.md#usage) | A WAV file I can play |
-| Extract fields from text | [Request structured JSON](core/Llama.md#structured-json-output) | A JSON string to parse in the next step |
-| Find relevant documents | [Choose embeddings or reranking](features/embeddings-rerank.md#when-to-use) | Vectors for search or scores for sorting results |
+| Set up the library | [Install](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/install.md) and [verify the package](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/install.md#verify-installation) | An import check and the installed version |
+| Chat with a local model | [Send a message](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/core/Llama.md#create_chat_completion) | The assistant's reply as text |
+| Describe a picture | [Load a vision model and an image](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaMultimodal.md#image-chat) | A text description |
+| Ask another question about the same image | [Keep the image and previous replies in the conversation](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaMultimodal.md#follow-up-questions-about-the-same-media) | An answer that uses the earlier context |
+| Summarize a video | [Read sampled frames](https://github.com/JamePeng/llama-cpp-python/blob/main/README.md#loading-a-local-video-with-generic-mtmd) or [include the soundtrack with Gemma4](https://github.com/JamePeng/llama-cpp-python/blob/main/README.md#send-a-video-with-its-soundtrack) | A summary of the action and, with audio, the dialogue |
+| Transcribe a recording | [Run speech recognition](https://github.com/JamePeng/llama-cpp-python/blob/main/README.md#speech-recognition-with-qwen3-asr-speech-to-text) | A text transcript |
+| Read text aloud | [Generate speech](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/examples/audio/audio-tts.md#usage) | A WAV file I can play |
+| Extract fields from text | [Request structured JSON](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/core/Llama.md#structured-json-output) | A JSON string to parse in the next step |
+| Find relevant documents | [Choose embeddings or reranking](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/features/embeddings-rerank.md#when-to-use) | Vectors for search or scores for sorting results |
 
 ### Build with a coding assistant
 
 Share the relevant guide, your installed version and the files you have.
 Describe a small input and how you'll check the result. Here's a request
-you can use with the [image chat guide](modules/LlamaMultimodal.md#image-chat).
+you can use with the [image chat guide](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaMultimodal.md#image-chat).
 
 > Write a Python script that describes a local photo and saves the description
 > to a UTF-8 text file. I have a vision model, its matching projector and a
@@ -121,56 +121,56 @@ photo before asking the assistant to process a whole folder.
 
 ### Start with the basics
 
-1. [Install the library](install.md) and [verify the native runtime](install.md#verify-installation).
-2. Learn how [`Llama`](core/Llama.md) loads a model, then [send a chat request](core/Llama.md#create_chat_completion) and read the reply.
+1. [Install the library](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/install.md) and [verify the native runtime](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/install.md#verify-installation).
+2. Learn how [`Llama`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/core/Llama.md) loads a model, then [send a chat request](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/core/Llama.md#create_chat_completion) and read the reply.
 
 ### Image, audio and video chat
 
-1. Review the [shared settings in `MTMDBaseHandler`](modules/LlamaMultimodal.md#mtmdbasehandler).
-2. Use [`GenericMTMDChatHandler`](modules/LlamaMultimodal.md#genericmtmdchathandler) for a [first image request](modules/LlamaMultimodal.md#image-chat).
-3. For the Gemma4 examples, [load the model and projector once](modules/LlamaMultimodal.md#load-once), then [try different attachments](modules/LlamaMultimodal.md#images-audio-video-and-mixed-attachments).
-4. [Ask follow-up questions](modules/LlamaMultimodal.md#follow-up-questions-about-the-same-media) and [stream the reply](modules/LlamaMultimodal.md#stream-output-and-measure-response-time).
+1. Review the [shared settings in `MTMDBaseHandler`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaMultimodal.md#mtmdbasehandler).
+2. Use [`GenericMTMDChatHandler`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaMultimodal.md#genericmtmdchathandler) for a [first image request](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaMultimodal.md#image-chat).
+3. For the Gemma4 examples, [load the model and projector once](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaMultimodal.md#load-once), then [try different attachments](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaMultimodal.md#images-audio-video-and-mixed-attachments).
+4. [Ask follow-up questions](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaMultimodal.md#follow-up-questions-about-the-same-media) and [stream the reply](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaMultimodal.md#stream-output-and-measure-response-time).
 
 ### Other workflows
 
 For model configuration and reuse:
 
-1. [Llama Cache](modules/LlamaCache.md)
-2. [Caching and State Reuse](features/caching.md)
-3. [Logger](modules/Logger.md)
+1. [Llama Cache](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaCache.md)
+2. [Caching and State Reuse](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/features/caching.md)
+3. [Logger](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/Logger.md)
 
 For embeddings and reranking:
 
-1. [Llama Embedding](modules/LlamaEmbedding.md)
-2. [Embeddings and Reranking](features/embeddings-rerank.md)
+1. [Llama Embedding](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaEmbedding.md)
+2. [Embeddings and Reranking](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/features/embeddings-rerank.md)
 
 For grammar-constrained generation:
 
-1. [Llama Grammar](modules/LlamaGrammar.md)
-2. [Grammar and Constrained Generation](features/grammar.md)
+1. [Llama Grammar](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaGrammar.md)
+2. [Grammar and Constrained Generation](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/features/grammar.md)
 
 For speculative decoding:
 
-1. [Llama Speculative Decoding](modules/LlamaSpeculative.md)
-2. [Stateful Speculative Decoding](examples/speculative-decoding.md)
-3. [DFlash2 Speculative Decoding](examples/dflash2-speculative-decoding.md)
+1. [Llama Speculative Decoding](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaSpeculative.md)
+2. [Stateful Speculative Decoding](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/examples/speculative-decoding.md)
+3. [DFlash2 Speculative Decoding](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/examples/dflash2-speculative-decoding.md)
 
 For RPC model offloading:
 
-1. [Installation](install.md#rpc-build-option)
-2. [RPC Model Offloading](features/rpc.md)
+1. [Installation](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/install.md#rpc-build-option)
+2. [RPC Model Offloading](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/features/rpc.md)
 
 For text-to-speech:
 
-1. [MTMD Speech Synthesis](examples/audio/audio-tts.md) — supported speech models, YuE2 songs, reference audio, generation controls, and output formats.
-2. [CLI TTS Example](../../examples/high_level_api/mtmd_tts.py) — single requests, multilingual scenarios, and batch synthesis.
-3. [Streamlit TTS Playground](../../examples/streamlit_tts/README.md) — reference upload/recording, playback, and downloads.
+1. [MTMD Speech Synthesis](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/examples/audio/audio-tts.md) — supported speech models, YuE2 songs, reference audio, generation controls, and output formats.
+2. [CLI TTS Example](https://github.com/JamePeng/llama-cpp-python/blob/main/examples/high_level_api/mtmd_tts.py) — single requests, multilingual scenarios, and batch synthesis.
+3. [Streamlit TTS Playground](https://github.com/JamePeng/llama-cpp-python/blob/main/examples/streamlit_tts/README.md) — reference upload/recording, playback, and downloads.
 
 For documentation contributors:
 
-1. [Wiki Schema](SCHEMA.md)
-2. [Contributing to the Wiki](contributing-to-wiki.md)
-3. [Git Commit Generation Agent](development/git-commit-generation-agent.md)
+1. [Wiki Schema](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/SCHEMA.md)
+2. [Contributing to the Wiki](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/contributing-to-wiki.md)
+3. [Git Commit Generation Agent](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/development/git-commit-generation-agent.md)
 
 ---
 
@@ -182,30 +182,30 @@ These links cover the reviewed Wiki pages available in this checkout.
 Paths are relative to `docs/wiki/`. Empty placeholders and planned topics
 are excluded.
 
-- [`install.md`](install.md)
-- [`core/Llama.md`](core/Llama.md)
-- [`modules/LlamaMultimodal.md`](modules/LlamaMultimodal.md)
-- [`modules/LlamaCache.md`](modules/LlamaCache.md)
-- [`modules/LlamaEmbedding.md`](modules/LlamaEmbedding.md)
-- [`modules/LlamaBatch.md`](modules/LlamaBatch.md)
-- [`modules/LlamaGrammar.md`](modules/LlamaGrammar.md)
-- [`modules/LlamaSpeculative.md`](modules/LlamaSpeculative.md)
-- [`modules/Logger.md`](modules/Logger.md)
-- [`modules/LlamaCppBindings.md`](modules/LlamaCppBindings.md)
-- [`modules/MTMDCppBindings.md`](modules/MTMDCppBindings.md)
-- [`features/caching.md`](features/caching.md)
-- [`features/embeddings-rerank.md`](features/embeddings-rerank.md)
-- [`features/grammar.md`](features/grammar.md)
-- [`features/rpc.md`](features/rpc.md)
-- [`examples/vision/vision-qwen.md`](examples/vision/vision-qwen.md)
-- [`examples/vision/vision-inkling2.md`](examples/vision/vision-inkling2.md)
-- [`examples/speculative-decoding.md`](examples/speculative-decoding.md)
-- [`examples/dflash2-speculative-decoding.md`](examples/dflash2-speculative-decoding.md)
-- [`examples/audio/audio-tts.md`](examples/audio/audio-tts.md)
-- [`troubleshooting.md`](troubleshooting.md)
-- [`development/git-commit-generation-agent.md`](development/git-commit-generation-agent.md)
-- [`SCHEMA.md`](SCHEMA.md)
-- [`contributing-to-wiki.md`](contributing-to-wiki.md)
+- [`install.md`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/install.md)
+- [`core/Llama.md`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/core/Llama.md)
+- [`modules/LlamaMultimodal.md`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaMultimodal.md)
+- [`modules/LlamaCache.md`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaCache.md)
+- [`modules/LlamaEmbedding.md`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaEmbedding.md)
+- [`modules/LlamaBatch.md`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaBatch.md)
+- [`modules/LlamaGrammar.md`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaGrammar.md)
+- [`modules/LlamaSpeculative.md`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaSpeculative.md)
+- [`modules/Logger.md`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/Logger.md)
+- [`modules/LlamaCppBindings.md`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/LlamaCppBindings.md)
+- [`modules/MTMDCppBindings.md`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/modules/MTMDCppBindings.md)
+- [`features/caching.md`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/features/caching.md)
+- [`features/embeddings-rerank.md`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/features/embeddings-rerank.md)
+- [`features/grammar.md`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/features/grammar.md)
+- [`features/rpc.md`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/features/rpc.md)
+- [`examples/vision/vision-qwen.md`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/examples/vision/vision-qwen.md)
+- [`examples/vision/vision-inkling2.md`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/examples/vision/vision-inkling2.md)
+- [`examples/speculative-decoding.md`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/examples/speculative-decoding.md)
+- [`examples/dflash2-speculative-decoding.md`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/examples/dflash2-speculative-decoding.md)
+- [`examples/audio/audio-tts.md`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/examples/audio/audio-tts.md)
+- [`troubleshooting.md`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/troubleshooting.md)
+- [`development/git-commit-generation-agent.md`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/development/git-commit-generation-agent.md)
+- [`SCHEMA.md`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/SCHEMA.md)
+- [`contributing-to-wiki.md`](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/contributing-to-wiki.md)
 
 ### Planned areas
 
@@ -233,6 +233,6 @@ are excluded.
 ## Project Links
 
 - [llama-cpp-python on GitHub](https://github.com/JamePeng/llama-cpp-python)
-- [Installation guide](install.md)
-- [Wiki schema](SCHEMA.md)
-- [Contribution guide](contributing-to-wiki.md)
+- [Installation guide](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/install.md)
+- [Wiki schema](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/SCHEMA.md)
+- [Contribution guide](https://github.com/JamePeng/llama-cpp-python/blob/main/docs/wiki/contributing-to-wiki.md)
